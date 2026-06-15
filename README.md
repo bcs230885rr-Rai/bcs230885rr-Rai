@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Rishikesh Rai 👋
 
-<!--
-**bcs230885rr-Rai/bcs230885rr-Rai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Student
+🏫 Gole Institute of Technology and Management
 
-Here are some ideas to get you started:
+## Skills
+- C
+- JavaScript
+- React.js
+- Node.js
+- MongoDB
+- Express.js
+- java
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+- Smart Quiz App
+- Personal Portfolio Website
+- Student Management
+
+## Goals
+- Become a Full Stack Developer
+- Contribute to Open Source
+- Learn Cloud Computing and DevOps
+
+## Connect With Me
+- GitHub: https://github.com/bcs230885rr-Rai
